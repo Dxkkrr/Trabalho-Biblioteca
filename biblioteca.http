@@ -1,0 +1,35 @@
+@biblioteca_HostAddress = http://localhost:5015
+
+### Página inicial
+GET {{biblioteca_HostAddress}}/
+Accept: application/json
+
+### Autores
+GET {{biblioteca_HostAddress}}/autores
+Accept: application/json
+
+### Criar autor
+POST {{biblioteca_HostAddress}}/autores
+Content-Type: application/json
+
+{
+  "nome": "Clarice Lispector",
+  "nacionalidade": "Brasileira",
+  "dataNascimento": "1920-12-10T00:00:00"
+}
+
+### Livros
+GET {{biblioteca_HostAddress}}/livros
+Accept: application/json
+
+### Criar livro
+POST {{biblioteca_HostAddress}}/livros
+Content-Type: application/json
+
+{
+  "titulo": "A Hora da Estrela",
+  "anoPublicacao": 1977,
+  "isbn": "9788535914845",
+  "autorId": 1,
+  "categoriaId": 1
+}
